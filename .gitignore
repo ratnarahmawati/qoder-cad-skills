@@ -1,0 +1,7 @@
+node_modules/
+tmp/
+*.log
+.DS_Store
+*.[dD][xX][fF]
+!/examples/clean_drawing.dxf
+!/examples/leaky_model_export.dxf

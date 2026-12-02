@@ -1,0 +1,6 @@
+# Creo DXF export checks (English UI)
+
+1. Export the approved views from a separate **Drawing** with **No Hidden** view display. A model-level `File > Save a Copy` to DXF can export tessellated 3D geometry; never send it as a 2D outline.
+2. For quilts, check **Hidden line removal for quilts** in View Display where available. Do not assume a sheet's visible line display removes all concealed data from the DXF.
+3. Exclude unapproved datum tags, GD&T, notes, title-block properties, and internal layers or block names. Keep the source model unchanged. If using **As Blocks** or layer mapping, inspect the exported names. If available for the selected export path, consider `intf_out_layer = none` when permitted by the customer's layer requirements.
+4. Select text DXF, then audit the written file and inspect all layouts, layers, and block definitions in a local CAD viewer. Fix the export before appearance changes. Review the final file separately; the script's SVG omits several entity types and cannot verify confidentiality.
